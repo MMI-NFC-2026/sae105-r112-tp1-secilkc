@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The dogs</title>
+  <link rel="stylesheet" href="/src/css/styles.css">
+  <link rel="alternate" hreflang="fr" href="https://TON-SITE.netlify.app/fr/dogs/index.html">
+  <link rel="alternate" hreflang="en" href="https://TON-SITE.netlify.app/en/dogs/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://TON-SITE.netlify.app/">
+</head>
+<body>
+  <header class="header">
+    <button class="burger" type="button" popovertarget="menu" aria-label="Menu">🍔</button>
+
+    <nav class="menu" id="menu" popover aria-label="Main menu">
+      <button class="menu__close burger burger--close" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close the menu" autofocus>🍔</button>
+      <h4>menu</h4>
+      <ul>
+        <li><a href="/en/index.html">Home</a></li>
+        <li><a href="/en/cats/index.html">Cats</a>
+          <ul>
+            <li><a href="/en/cats/cat-1.html">cat 1</a></li>
+            <li><a href="/en/cats/cat-2.html">cat 2</a></li>
+          </ul>
+        </li>
+        <li><a href="/en/dogs/index.html">Dogs</a>
+          <ul>
+            <li><a href="/en/dogs/dog-1.html">dog 1</a></li>
+            <li><a href="/en/dogs/dog-2.html">dog 2</a></li>
+          </ul>
+        </li>
+      </ul>
+      <p><a href="/fr/dogs/index.html" hreflang="fr" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'">Français</a></p>
+    </nav>
+  </header>
+
+  <main>
+    <h1>The dogs</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam fugit maiores accusamus quisquam ad veritatis officiis numquam ex rem porro.</p>
+  </main>
+</body>
+</html>
